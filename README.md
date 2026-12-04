@@ -97,12 +97,25 @@ _Covers Linux, SQL, SIEM tools, IDS, threat detection, and risk mitigation techn
 
 ---
 
-### 📚 Certification Providers
+### 📚 Learning and credential platforms
 
 [![Coursera](https://img.shields.io/badge/Coursera-0056D2?style=flat&logo=coursera&logoColor=white)](https://www.coursera.org/user/26688abdb33feb64ee95b2754925db27)
 [![LinkedIn Learning](https://img.shields.io/badge/LinkedIn%20Learning-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bobbyfalero)
 
 ---
+
+## Additional security training and practical application
+
+My cybersecurity education extends beyond the Google Professional Certificate. I have completed security-related training and course-completion credentials through LinkedIn Learning and TryHackMe, including the TryHackMe Pre Security Certificate as listed on my LinkedIn profile. My Network+ and Security+ preparation includes completed coursework across learning platforms such as LinkedIn Learning, Coursera and Udemy, alongside continued exam preparation. Individual course titles, providers, dates and evidence will be reconciled with my credential records; this summary does not claim completion of every course on each platform.
+
+I apply this education in my professional business systems development and technology consulting work, as well as in my personal home lab. These are distinct settings: the case studies linked below document home lab evidence, not client production deployments.
+
+| Applied area | Examples and evidence |
+|---|---|
+| Business systems and technology consulting | ERPNext/Frappe development, containerized environments, technical troubleshooting and security-aware implementation in professional work; no confidential client records are published |
+| Network administration and security | [Flint 2 integration](https://github.com/CyberSecFale/Lenny-AI-Workstation/blob/main/docs/case-studies/2026-12-02-flint2-network-integration.md): link negotiation, network-path correction, SSH access-policy investigation |
+| Systems administration and recovery | [Operation Lenny](https://github.com/CyberSecFale/Lenny-AI-Workstation/blob/main/docs/case-studies/2026-12-02-operation-lenny.md): Linux diagnostics, Docker service recovery, backup integrity checks; restoration testing pending |
+| Portable administration | [Home lab deployment](https://github.com/CyberSecFale/FALE-Home_Unified_Lab/blob/main/docs/case-studies/2026-12-04-home-lab-deployment.md): Debian inventory, SSH client and Git verification; remote access pending |
 
 ## 🎯 Certification exam progress and continuing study
 
@@ -110,8 +123,8 @@ _Covers Linux, SQL, SIEM tools, IDS, threat detection, and risk mitigation techn
 |---|---|
 | CompTIA A+ Core 1 | Passed February 6, 2026 (owner-reported; also recorded in the professional portfolio) |
 | CompTIA A+ Core 2 | In progress; full A+ certification has not been earned |
-| CompTIA Network+ | Continuing study; exam preparation course completed, certification not claimed |
-| CompTIA Security+ | Continuing study; certification not claimed |
+| CompTIA Network+ | Completed exam-preparation coursework, including the recorded LinkedIn Learning N10-009 course; ongoing review; certification not claimed |
+| CompTIA Security+ | Completed preparation coursework reported by owner; ongoing review; certification not claimed |
 | CISM | Preparation coursework listed above; certification not claimed |
 
 The Google Cybersecurity Professional Certificate is an earned professional certificate. LinkedIn Learning and other course-completion certificates document education and are not substitutes for vendor or professional certification exams. The existing dates and gallery are retained from the historical repository record; individual certificate images and exam score reports have not been independently audited in this update.

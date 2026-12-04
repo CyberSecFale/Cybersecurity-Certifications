@@ -1,11 +1,11 @@
 # 🛡️ Cybersecurity-Certifications
 
-A public showcase of completed cybersecurity certifications and hands-on coursework, including the Google Cybersecurity Professional Certificate and LinkedIn Learning achievements.  
+A public record of earned professional certificates, completed technical coursework, and certification exam progress. Course-completion records and exam preparation are distinct from awarded industry certifications.  
 Curated by **Bobby Falero** (CyberSecFale) as part of a growing portfolio.
 
 ---
 
-## 🎓 Certifications
+## 🎓 Earned professional certificate
 
 ### 📘 Google Cybersecurity Professional Certificate  
 ![Google](certs/Google_Cybersecurity_Certificate_2025.png)  
@@ -14,7 +14,7 @@ _Covers Linux, SQL, SIEM tools, IDS, threat detection, and risk mitigation techn
 
 ---
 
-## 🧠 Coursera Certificates (Google & Packt)
+## 🧠 Completed Coursera coursework (Google & Packt)
 
 | Course Title | Completion Date | Skills Covered |
 |--------------|------------------|----------------|
@@ -30,13 +30,13 @@ _Covers Linux, SQL, SIEM tools, IDS, threat detection, and risk mitigation techn
 
 ---
 
-## 💼 LinkedIn Learning Certifications
+## 💼 LinkedIn Learning course-completion records
 
 | Course Title | Completion Date | Skills Covered |
 |--------------|------------------|----------------|
 | CompTIA Network+ (N10-009) Cert Prep | May 20, 2025 | Network Admin, Network Security |
 | Cybersecurity Foundations: GRC | May 1, 2025 | Governance, Risk, Compliance |
-| Certified InfoSec Manager (CISM) – Risk | Apr 22, 2025 | IT Risk Mgmt, Security Mgmt |
+| CISM certification preparation — Information Security Risk Management | Apr 22, 2025 | IT Risk Mgmt, Security Mgmt |
 | International Business Foundations | Apr 22, 2025 | Global Business |
 | Programming Foundations: Web Security | Apr 12, 2025 | Secure Coding, Web App Security |
 | SIEM Introduction | Apr 2, 2025 | Log Correlation, Alerting |
@@ -69,13 +69,13 @@ _Covers Linux, SQL, SIEM tools, IDS, threat detection, and risk mitigation techn
 
 ---
 
-### 🧠 Combined Skills Portfolio
+### 🧠 Combined Skills Portfolio (coursework and training)
 
 - **Security Operations** (SIEM, IR, GRC)
 - **Network Administration** (TCP/IP, Routing, Firewalls)
 - **Secure Coding & Web Development** (SSL, WordPress)
 - **IT Support** (Help Desk, Desktop Troubleshooting)
-- **Business & Leadership** (CISM, Global Biz Foundations)
+- **Business & Leadership** (CISM exam-preparation coursework, International Business Foundations)
 
 > _"Study while others are sleeping. Work while others are loafing. Prepare while others are playing. Dream while others are wishing."_  
 > — William Arthur Ward
@@ -97,19 +97,41 @@ _Covers Linux, SQL, SIEM tools, IDS, threat detection, and risk mitigation techn
 
 ---
 
-### 📚 Certification Providers
+### 📚 Learning and credential platforms
 
 [![Coursera](https://img.shields.io/badge/Coursera-0056D2?style=flat&logo=coursera&logoColor=white)](https://www.coursera.org/user/26688abdb33feb64ee95b2754925db27)
-[![LinkedIn Learning](https://img.shields.io/badge/LinkedIn%20Learning-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/c21bobbyfalero)
+[![LinkedIn Learning](https://img.shields.io/badge/LinkedIn%20Learning-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bobbyfalero)
 
 ---
 
-### 🎯 Current Focus
+## Additional security training and practical application
 
-![Studying](https://img.shields.io/badge/Studying-Certification-lightgrey)
-![Security+](https://img.shields.io/badge/Security%2B-Yellow?style=flat)
-![Next Up: CEH](https://img.shields.io/badge/Next%20Up-CEH-red)
-![Hands On](https://img.shields.io/badge/Labs-Hands%20On-blue)
+My cybersecurity education extends beyond the Google Professional Certificate. I have completed security-related training and course-completion credentials through LinkedIn Learning and TryHackMe, including the TryHackMe Pre Security Certificate as listed on my LinkedIn profile. My Network+ and Security+ preparation includes completed coursework across learning platforms such as LinkedIn Learning, Coursera and Udemy, alongside continued exam preparation. Individual course titles, providers, dates and evidence will be reconciled with my credential records; this summary does not claim completion of every course on each platform.
+
+I apply this education in my professional business systems development and technology consulting work, as well as in my personal home lab. These are distinct settings: the case studies linked below document home lab evidence, not client production deployments.
+
+| Applied area | Examples and evidence |
+|---|---|
+| Business systems and technology consulting | ERPNext/Frappe development, containerized environments, technical troubleshooting and security-aware implementation in professional work; no confidential client records are published |
+| Network administration and security | [Flint 2 integration](https://github.com/CyberSecFale/Lenny-AI-Workstation/blob/main/docs/case-studies/2026-12-02-flint2-network-integration.md): link negotiation, network-path correction, SSH access-policy investigation |
+| Systems administration and recovery | [Operation Lenny](https://github.com/CyberSecFale/Lenny-AI-Workstation/blob/main/docs/case-studies/2026-12-02-operation-lenny.md): Linux diagnostics, Docker service recovery, backup integrity checks; restoration testing pending |
+| Portable administration | [Home lab deployment](https://github.com/CyberSecFale/FALE-Home_Unified_Lab/blob/main/docs/case-studies/2026-12-04-home-lab-deployment.md): Debian inventory, SSH client and Git verification; remote access pending |
+
+## 🎯 Certification exam progress and continuing study
+
+| Credential or exam | Status |
+|---|---|
+| CompTIA A+ Core 1 | Passed February 6, 2026 (owner-reported; also recorded in the professional portfolio) |
+| CompTIA A+ Core 2 | In progress; full A+ certification has not been earned |
+| CompTIA Network+ | Completed exam-preparation coursework, including the recorded LinkedIn Learning N10-009 course; ongoing review; certification not claimed |
+| CompTIA Security+ | Completed preparation coursework reported by owner; ongoing review; certification not claimed |
+| CISM | Preparation coursework listed above; certification not claimed |
+
+The Google Cybersecurity Professional Certificate is an earned professional certificate. LinkedIn Learning and other course-completion certificates document education and are not substitutes for vendor or professional certification exams. The existing dates and gallery are retained from the historical repository record; individual certificate images and exam score reports have not been independently audited in this update.
+
+For additional professional history and ongoing projects, see my [technical portfolio](https://github.com/CyberSecFale/cybersecurity-portfolio) and [LinkedIn profile](https://www.linkedin.com/in/bobbyfalero).
+
+*Credential status reviewed December 4, 2026. Additional credentials will be added after evidence and issuer details are reviewed.*
 
 ---
 
